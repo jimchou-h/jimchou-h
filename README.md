@@ -57,6 +57,16 @@
 | **[react-agent-mini](https://github.com/jimchou-h/react-agent-mini)** | 最简 ReAct Agent 实现：消息结构对齐 Claude，经 OpenAI 兼容层调用 DeepSeek，支持工具调用、MCP 与 Hooks | `ReAct` `TypeScript` |
 | **[vue-text-ellipsis-center](https://github.com/jimchou-h/vue-text-ellipsis-center)** | 同时支持 Vue 2 / Vue 3 的文本省略组件：start / middle / end 省略、多行、展开收起、懒加载 | `Vue` `npm` |
 
+## 贡献动态
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimchou-h/jimchou-h/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jimchou-h/jimchou-h/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/jimchou-h/jimchou-h/output/snake-light.svg" alt="Contribution snake" width="100%">
+  </picture>
+</p>
+
 ---
 
 <p align="center">
