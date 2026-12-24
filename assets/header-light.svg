@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Jingzhou Huang — Frontend Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f9ff"/>
+      <stop offset="0.52" stop-color="#e9f0ff"/>
+      <stop offset="1" stop-color="#f3f6ff"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="0.5" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1e293b" fill-opacity="0.08"/>
+    </pattern>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f5f8ff"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7d5f2"/>
+      <stop offset="1" stop-color="#e6ecfa"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1e3a8a" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="bottomLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f46e5" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#0891b2" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+  <circle cx="1130" cy="10" r="360" fill="url(#glowA)"/>
+  <circle cx="120" cy="330" r="330" fill="url(#glowB)"/>
+
+  <!-- intro -->
+  <rect x="76" y="65" width="34" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="122" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="4" fill="#64748b">HELLO, I'M</text>
+
+  <text x="74" y="152" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-1" fill="#0f172a">Jingzhou Huang</text>
+  <rect x="76" y="172" width="132" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="76" y="220" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" fill="#1e293b">Frontend Engineer · Vue / TypeScript · AI Agent Tooling</text>
+  <text x="76" y="256" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui, sans-serif" font-size="16" fill="#5b6b82">6 年+ 前端开发 · 工程化与性能治理 · 把 Agent 实践沉淀为可复用的 Skill 与工具</text>
+
+  <!-- terminal card -->
+  <g filter="url(#cardShadow)">
+    <rect x="872" y="54" width="336" height="212" rx="16" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1.2"/>
+  </g>
+  <circle cx="896" cy="78" r="5" fill="#ff5f57"/>
+  <circle cx="914" cy="78" r="5" fill="#febc2e"/>
+  <circle cx="932" cy="78" r="5" fill="#28c840"/>
+  <text x="1192" y="83" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">~/jimchou-h</text>
+  <line x1="872" y1="96" x2="1208" y2="96" stroke="#0f172a" stroke-opacity="0.07" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" xml:space="preserve">
+    <text x="894" y="128"><tspan fill="#7c3aed">const</tspan><tspan fill="#1e293b"> focus = {</tspan></text>
+    <text x="894" y="151"><tspan fill="#0369a1">  stack</tspan><tspan fill="#64748b">: [</tspan><tspan fill="#047857">'Vue', 'TypeScript'</tspan><tspan fill="#64748b">],</tspan></text>
+    <text x="894" y="174"><tspan fill="#0369a1">  agent</tspan><tspan fill="#64748b">: [</tspan><tspan fill="#047857">'Agent Skills', 'Eval'</tspan><tspan fill="#64748b">],</tspan></text>
+    <text x="894" y="197"><tspan fill="#0369a1">  ship </tspan><tspan fill="#64748b">: </tspan><tspan fill="#047857">'fast &amp; reliable'</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="894" y="220"><tspan fill="#64748b">}</tspan></text>
+    <text x="894" y="243"><tspan fill="#94a3b8">// keep shipping</tspan></text>
+  </g>
+
+  <rect x="0" y="318" width="1280" height="2" fill="url(#bottomLine)"/>
+</svg>
